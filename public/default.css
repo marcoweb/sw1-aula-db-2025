@@ -1,0 +1,8 @@
+body {
+    font-family: sans-serif;
+}
+
+input[type="text"] {
+    border-radius: 8px;
+}
+ 
